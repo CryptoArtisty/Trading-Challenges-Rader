@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Discover verified, free-to-enter trading competitions from prop firms and exchanges. No entry fees, deposits, paid evaluations or funded live-account requirements.">
+  <meta property="og:title" content="TradingChallengesRadar — Free trading competitions">
+  <meta property="og:description" content="A carefully verified directory of formal trading competitions you can enter for free.">
+  <meta property="og:type" content="website">
+  <title>TradingChallengesRadar — Free trading competitions</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> STRICTLY FREE-TO-ENTER COMPETITIONS <span class="announcement-sep">·</span> NO DEPOSITS. NO PAID ACCOUNTS. NO LIVE FUNDED TRADING.</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="TradingChallengesRadar home">
+      <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 29 15 20l6 5 13-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 10h9v9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="brand-name">TradingChallenges<span>Radar</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#competitions">Competitions</a><a href="#standards">Our standards</a><a href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="#competitions">Explore competitions <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> THE FREE-ENTRY COMPETITION DIRECTORY</div>
+        <h1>Compete on skill.<br><em>Not on your wallet.</em></h1>
+        <p class="hero-copy">Discover formal trading competitions from verified prop firms and exchanges. Every listed competition must meet our strict no-payment, demo-only entry rules.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#competitions">Find a competition <span>→</span></a><a class="text-link" href="#standards">What qualifies? <span>↗</span></a></div>
+        <div class="hero-proof">
+          <div class="proof-item"><span class="proof-icon">✓</span><span><b>$0 to enter</b><small>No fees or deposits</small></span></div>
+          <div class="proof-item"><span class="proof-icon">✓</span><span><b>Demo / simulated only</b><small>No funded live accounts</small></span></div>
+          <div class="proof-item"><span class="proof-icon">✓</span><span><b>Verified organisers</b><small>Official sources checked</small></span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="radar-core"><div class="radar-sweep"></div><div class="radar-center"><span> TCR </span></div><i class="radar-point point-a"></i><i class="radar-point point-b"></i><i class="radar-point point-c"></i></div>
+        <div class="floating-card card-top"><span class="mini-check">✓</span><span><b>Free entry verified</b><small>Eligibility standard passed</small></span></div>
+        <div class="floating-card card-bottom"><span class="mini-calendar">◷</span><span><b>Official rules checked</b><small>Source-first listings</small></span></div>
+        <div class="visual-caption">A clearer signal in a crowded market.</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Eligibility requirements"><div><span>ZERO ENTRY FEES</span><b>✳</b><span>NO DEPOSITS</span><b>✳</b><span>NO PAID EVALUATIONS</span><b>✳</b><span>NO FUNDED LIVE ACCOUNTS</span><b>✳</b><span>VERIFIED ORGANISERS</span><b>✳</b><span>ZERO ENTRY FEES</span><b>✳</b><span>NO DEPOSITS</span><b>✳</b></div></section>
+
+    <section class="directory section" id="competitions">
+      <div class="section-heading">
+        <div><div class="eyebrow dark-eyebrow">THE DIRECTORY</div><h2>Find your next <em>competition.</em></h2><p class="section-intro">Only opportunities that meet every one of our eligibility rules make it into the directory.</p></div>
+        <div class="directory-count"><strong id="resultCount">0</strong><span>verified listings</span></div>
+      </div>
+      <div class="filter-panel">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search competitions or organisers…" autocomplete="off"><kbd>SEARCH</kbd></label>
+        <div class="filter-row">
+          <label class="select-wrap"><span>Market</span><select id="marketFilter"><option value="all">All markets</option><option>Forex</option><option>Crypto</option><option>Stocks</option><option>Futures</option><option>Multi-asset</option></select></label>
+          <label class="select-wrap"><span>Organiser</span><select id="organiserFilter"><option value="all">All organisers</option><option value="Prop firm">Prop firms</option><option value="Exchange">Exchanges</option></select></label>
+          <label class="select-wrap"><span>Status</span><select id="statusFilter"><option value="all">All statuses</option><option value="Open">Registration open</option><option value="Upcoming">Upcoming</option></select></label>
+          <button class="reset-button" id="resetFilters">Reset filters ↺</button>
+        </div>
+      </div>
+      <div class="results-bar"><span id="resultsLabel">Showing all verified competitions</span><span class="sort-label">SORTED BY <b>REGISTRATION DEADLINE</b></span></div>
+      <div id="competitionGrid" class="competition-grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon">⌕</div><h3>No qualifying competitions listed yet.</h3>
+        <p>We would rather show no results than publish a competition that fails our standards. Check back as new opportunities are verified.</p>
+        <button class="button button-dark" id="clearEmptyFilters">Clear filters</button>
+      </div>
+      <p class="directory-note"><span>ⓘ</span> Listings are time-sensitive. Always confirm current availability and rules on the organiser's official website before registering.</p>
+    </section>
+
+    <section class="standards section" id="standards">
+      <div class="standards-intro"><div class="eyebrow">OUR NON-NEGOTIABLE RULES</div><h2>Free means <em>free.</em><br>No fine print.</h2><p>“Free registration” is not enough. We examine what a participant must actually do to qualify, trade and claim a prize.</p><a class="text-link light-link" href="#about">How we verify listings <span>↗</span></a></div>
+      <div class="standards-list">
+        <article class="standard-item"><span class="standard-number">01</span><div><h3>Verified prop firm or exchange</h3><p>The organiser must pass our independent identity and source checks. A familiar logo alone is not verification.</p></div><span class="standard-check">✓</span></article>
+        <article class="standard-item"><span class="standard-number">02</span><div><h3>Zero financial commitment</h3><p>No entry fee, deposit, account purchase, subscription, paid evaluation or mandatory payment of any kind.</p></div><span class="standard-check">✓</span></article>
+        <article class="standard-item"><span class="standard-number">03</span><div><h3>Demo or simulated trading only</h3><p>Participants must not be required to trade a funded or personal live account to enter or compete.</p></div><span class="standard-check">✓</span></article>
+        <article class="standard-item"><span class="standard-number">04</span><div><h3>Formal, official competition</h3><p>We require an official announcement, published rules, dates, eligibility terms and a genuine registration route.</p></div><span class="standard-check">✓</span></article>
+      </div>
+    </section>
+
+    <section class="reject section">
+      <div class="reject-heading"><div class="eyebrow dark-eyebrow">WHAT WE EXCLUDE</div><h2>Some offers don't <em>make the cut.</em></h2><p>These are automatic disqualifiers, even if an organiser advertises the competition as free.</p></div>
+      <div class="reject-grid">
+        <div class="reject-card"><span>01</span><b>Funded live-account trading</b><small>Any requirement to trade a funded live account.</small></div>
+        <div class="reject-card"><span>02</span><b>Deposits or purchases</b><small>Any mandatory deposit, paid account or evaluation.</small></div>
+        <div class="reject-card"><span>03</span><b>Hidden participation costs</b><small>Platform fees, subscriptions or other required payments.</small></div>
+        <div class="reject-card"><span>04</span><b>Unverified organisers</b><small>Informal contests, third-party giveaways or unknown operators.</small></div>
+      </div>
+    </section>
+
+    <section class="how section" id="about">
+      <div class="how-heading"><div class="eyebrow dark-eyebrow">HOW IT WORKS</div><h2>Discovered. Checked. <em>Listed.</em></h2></div>
+      <div class="how-steps">
+        <div class="how-step"><span class="step-icon">⌕</span><span class="step-no">STEP 01</span><h3>We discover</h3><p>We monitor official prop-firm and exchange announcements for formal trading competitions.</p></div>
+        <div class="how-step"><span class="step-icon">✓</span><span class="step-no">STEP 02</span><h3>We verify</h3><p>We check organiser identity, entry costs, account type, rules, eligibility and official links.</p></div>
+        <div class="how-step"><span class="step-icon">↗</span><span class="step-no">STEP 03</span><h3>You go direct</h3><p>We summarise the opportunity and link you to the organiser's original announcement or registration page.</p></div>
+      </div>
+    </section>
+
+    <section class="submit-cta">
+      <div><div class="eyebrow">SPOTTED A COMPETITION?</div><h2>Help us find the <em>real ones.</em></h2><p>Know of an official, free-to-enter demo trading competition from a prop firm or exchange? Send us the official link for review.</p></div>
+      <a class="button button-primary" id="submitLink" href="mailto:submissions@tradingchallengesradar.com?subject=Competition%20submission">Submit an official link <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 29 15 20l6 5 13-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 10h9v9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-name">TradingChallenges<span>Radar</span></span></a>
+    <p>Independent discovery. Strict eligibility. Original sources.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> TradingChallengesRadar</span><span>We are an information directory, not a competition organiser or financial adviser.</span><a href="mailto:hello@tradingchallengesradar.com">Contact</a></div>
+  </footer>
+
+  <dialog id="detailDialog" class="detail-dialog"><button class="dialog-close" id="closeDialog" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
